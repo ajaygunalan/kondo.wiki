@@ -1,4 +1,4 @@
-Welcome to the kondo wiki!
+Welcome to the Kondo Servo Series - Wiki!
 
 To control the [KONDO Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
 
