@@ -1,9 +1,17 @@
 Welcome to the kondo wiki!
 
 To control the [KONDO Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
- 
-You need [ICS conversion board
-](https://kondo-robot.com/product/03121) and also [Dual USB adapter HS](https://kondo-robot.com/product/02116) will be prefered since you can test from your PC using it.
 
-The Kondo provides default [arduino library](https://kondo-robot.com/faq/ics-library-a2) and all the necessary instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/IcsLibrary_forArduino_2_0.ja.en.pdf) 
+**From Arduino:** 
+1. You need [ICS conversion board
+](https://kondo-robot.com/product/03121)   
+2. Install the Kondo [arduino library](https://kondo-robot.com/faq/ics-library-a2) and all the necessary instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/IcsLibrary_forArduino_2_0.ja.en.pdf) 
+3. If you want to control without using their library, you can use [this code](https://github.com/ajaygunalan/kondo/blob/master/kondo.ino) as reference to control from another controller board.
+
+**From your PC(Windows Only):** 
+1. You need a [Dual USB adapter HS](https://kondo-robot.com/product/02116)
+2. Install the [Firmware](https://kondo-robot.com/faq/dual-usb-adapter-hs-manual) for Dual USB adapter HS.
+3. Install the [ICS 3.5 Serial Manager Software](https://kondo-robot.com/faq/ics3-5-serial-manager-software)
+
+
 
