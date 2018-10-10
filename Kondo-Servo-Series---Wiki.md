@@ -14,3 +14,6 @@
 3. Install the [ICS 3.5 Serial Manager Software](https://kondo-robot.com/faq/ics3-5-serial-manager-software)
 4. ICS 3.5 Serial Manager Software is in Japanese Language, I roughly translated it [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/Kondo.docx)
 5. Detailed translated instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/ICS3.5ManagerSoftwareManualV112.ja.en.pdf) 
+
+
+Next Servos: **KRS6003R2JV ICS** & **B3M-SC-1170-A**
