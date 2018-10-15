@@ -7,6 +7,12 @@
 ](https://kondo-robot.com/product/03121)   
 2. Install the Kondo [arduino library](https://kondo-robot.com/faq/ics-library-a2) and all the necessary instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/IcsLibrary_forArduino_2_0.ja.en.pdf) 
 3. If you want to control **without using their library**, you can use [this code](https://github.com/ajaygunalan/kondo/blob/master/kondo.ino) as reference to control from another controller board.
+4. Initially [open loop daisy chain testing](https://www.youtube.com/watch?v=KiTWcHhEI2o)
+
+**To Do**
+1. Daisy Chain with closed loop.
+2. Measuring delay
+3. Changing the speed of other factors of the servo.
 
 **From your PC(Windows Only):** 
 1. You need a [Dual USB adapter HS](https://kondo-robot.com/product/02116)
