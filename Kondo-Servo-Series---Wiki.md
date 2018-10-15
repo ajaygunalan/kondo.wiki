@@ -7,7 +7,7 @@
 ](https://kondo-robot.com/product/03121)   
 2. Install the Kondo [arduino library](https://kondo-robot.com/faq/ics-library-a2) and all the necessary instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/IcsLibrary_forArduino_2_0.ja.en.pdf) 
 3. If you want to control **without using their library**, you can use [this code](https://github.com/ajaygunalan/kondo/blob/master/kondo.ino) as reference to control from another controller board.
-4. Initially [open loop daisy chain testing](https://www.youtube.com/watch?v=KiTWcHhEI2o)
+4. Initially [open loop daisy chain testing (video)](https://www.youtube.com/watch?v=KiTWcHhEI2o)
 
 **To Do**
 1. Daisy Chain with closed loop.
