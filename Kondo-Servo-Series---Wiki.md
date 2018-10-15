@@ -12,7 +12,7 @@
 **To Do**
 1. Daisy Chain with closed loop.
 2. Measuring delay
-3. Changing the speed of other factors of the servo.
+3. Changing the **speed** and other factors such as **retention** of the servo.
 
 **From your PC(Windows Only):** 
 1. You need a [Dual USB adapter HS](https://kondo-robot.com/product/02116)
