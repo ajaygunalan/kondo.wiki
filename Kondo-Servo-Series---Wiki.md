@@ -6,11 +6,11 @@
 1. You need [ICS conversion board
 ](https://kondo-robot.com/product/03121)   
 2. Install the Kondo [arduino library](https://kondo-robot.com/faq/ics-library-a2) and all the necessary instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/IcsLibrary_forArduino_2_0.ja.en.pdf) 
-3. If you want to control **without using their library**, you can use [this code](https://github.com/ajaygunalan/kondo/blob/master/kondo.ino) as reference to control from another controller board.
+3. If you want to control **without using their library**, you can use [this code](https://github.com/ajaygunalan/kondo/blob/master/kondo.ino) as a reference to control from another controller board.
 4. Initially [open loop daisy chain testing (video)](https://www.youtube.com/watch?v=KiTWcHhEI2o)
 
 **To Do**
-1. Daisy Chain with closed loop.
+1. Daisy Chain with the closed loop.
 2. Measuring delay
 3. Changing the **speed** and other factors such as **retention** of the servo.
 
@@ -18,7 +18,7 @@
 1. You need a [Dual USB adapter HS](https://kondo-robot.com/product/02116)
 2. Install the [Firmware](https://kondo-robot.com/faq/dual-usb-adapter-hs-manual) for Dual USB adapter HS.
 3. Install the [ICS 3.5 Serial Manager Software](https://kondo-robot.com/faq/ics3-5-serial-manager-software)
-4. ICS 3.5 Serial Manager Software is in Japanese Language, I roughly translated it [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/Kondo.docx)
+4. ICS 3.5 Serial Manager Software is in the Japanese Language, I roughly translated it [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/Kondo.docx)
 5. Detailed translated instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/ICS3.5ManagerSoftwareManualV112.ja.en.pdf) 
 
 
