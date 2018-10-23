@@ -35,7 +35,7 @@ Next Servos: **KRS6003R2JV ICS** & **B3M-SC-1170-A**
 ### Default position for test rig
 **Sit**
 Hip = 9800 (ID: 1)
-Knee =5600 (ID: 0
+Knee =5600 (ID: 0)
 
 **Stand**
 Hip = 8100 (ID: 1)
