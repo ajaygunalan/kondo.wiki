@@ -24,3 +24,8 @@
 
 
 Next Servos: **KRS6003R2JV ICS** & **B3M-SC-1170-A**
+
+
+**Maximum Join Limit**
+1. Hip => Max: 115000 & Min: 5000
+2. Knee=> Max: 8600 & Min: 3500
