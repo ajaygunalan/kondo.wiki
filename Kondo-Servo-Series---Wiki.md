@@ -1,6 +1,6 @@
 # Welcome to the Kondo Servo Series - Wiki!
 
-## To control the [Kondo Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
+### To control the [Kondo Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
 
 **From Arduino:** 
 1. You need [ICS conversion board
@@ -26,18 +26,24 @@
 Next Servos: **KRS6003R2JV ICS** & **B3M-SC-1170-A**
 
 
-### Default position for the Le test rig
-
-**Sit**
-Hip = 9800 (ID: 1)
-Knee =5600 (ID: 0)
-
-**Stand**
-Hip = 8100 (ID: 1)
-Knee =5600 (ID: 0)
+### Default position's for the Leg
 
 **Maximum Join Limit**
 1. Hip => Max: 115000 & Min: 5000 ID: 1
 2. Knee=> Max: 8600 & Min: 3500   ID: 0
 3. Coupled for Hip => Min: 6500
 4. Coupled for Knee => Max: 8400
+
+**Sit**
+
+Hip = 9800 (ID: 1)
+
+Knee =5600 (ID: 0)
+
+**Stand**
+
+Hip = 8100 (ID: 1)
+
+Knee =5600 (ID: 0)
+
+
