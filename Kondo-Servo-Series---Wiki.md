@@ -26,13 +26,8 @@
 Next Servos: **KRS6003R2JV ICS** & **B3M-SC-1170-A**
 
 
-**Maximum Join Limit**
-1. Hip => Max: 115000 & Min: 5000 ID: 1
-2. Knee=> Max: 8600 & Min: 3500   ID: 0
-3. Coupled for Hip => Min: 6500
-4. Coupled for Knee => Max: 8400
+### Default position for the Le test rig
 
-### Default position for test rig
 **Sit**
 Hip = 9800 (ID: 1)
 Knee =5600 (ID: 0)
@@ -40,3 +35,9 @@ Knee =5600 (ID: 0)
 **Stand**
 Hip = 8100 (ID: 1)
 Knee =5600 (ID: 0)
+
+**Maximum Join Limit**
+1. Hip => Max: 115000 & Min: 5000 ID: 1
+2. Knee=> Max: 8600 & Min: 3500   ID: 0
+3. Coupled for Hip => Min: 6500
+4. Coupled for Knee => Max: 8400
