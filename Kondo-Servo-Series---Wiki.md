@@ -37,27 +37,35 @@ Next Servos: **KRS6003R2JV ICS** & **B3M-SC-1170-A**
 2. Coupled: (When Hip & Knee are connected)
 * Hip  => ID: 1; Min: 6500; Max: 11500;  
 * Knee => ID: 0; Min: 3500; Max: 8400;
+ 
+These macros are used to enforce the joint limit constarint:
 
-`#define HIP_ID 1`
-`#define HIP_MIN 6500`
-`#define HIP_MAX 11500`
+```
+#define HIP_ID 1
+#define HIP_MIN 6500
+#define HIP_MAX 11500
 
-`#define KNEE_ID 0`
-`#define KNEE_MIN 3500`
-`#define KNEE_MAX 8400`
+#define KNEE_ID 0
+#define KNEE_MIN 3500
+#define KNEE_MAX 8400
+```
 
 **Sit**
 
 * Hip = 9800 (ID: 1)
 * Knee =5600 (ID: 0)
 
-`#define SIT_HIP 9800`
-`#define SIT_KNEE 5600 `
+```
+#define SIT_HIP 9800
+#define SIT_KNEE 5600 
+```
 
 **Stand**
 
 * Hip = 8100 (ID: 1)
 * Knee =5600 (ID: 0)
 
-`#define SIT_HIP 9800`
-`#define SIT_KNEE 5600 `
+```
+#define SIT_HIP 9800
+#define SIT_KNEE 5600
+```
