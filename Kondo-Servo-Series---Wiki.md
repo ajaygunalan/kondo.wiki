@@ -1,6 +1,6 @@
 # Welcome to the Kondo Servo Series - Wiki!
 
-### To control the [Kondo Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
+**Reference values for assembly of Stoch 2.0**
 
 | 3500 Knee    | 11500 Hip        | 6100 Abduction | 
 |:----------   |:-------------    | :------        |
@@ -10,6 +10,7 @@
 | 10           |11                |12              | 
 
 
+### To control the [Kondo Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
 
 **From Arduino:** 
 1. You need [ICS conversion board
