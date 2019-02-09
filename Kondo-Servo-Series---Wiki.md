@@ -2,6 +2,15 @@
 
 ### To control the [Kondo Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
 
+| 3500 Knee    | 11500 Hip        | 6100 Abduction | 
+|:----------   |:-------------    | :------        |
+| 01           |02                |03              |
+| 04           |05                |06              |
+| 07           |08                |09              |  
+| 10           |11                |12              | 
+
+
+
 **From Arduino:** 
 1. You need [ICS conversion board
 ](https://kondo-robot.com/product/03121)   
