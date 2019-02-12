@@ -23,8 +23,8 @@ ID  = 14; Baudrate = 1250000; Attached to the top of the board
 2. Install the Kondo [arduino library](https://kondo-robot.com/faq/ics-library-a2) and all the necessary instructions are [here.](https://github.com/ajaygunalan/kondo/blob/master/docs/IcsLibrary_forArduino_2_0.ja.en.pdf) 
 3. If you want to control **without using their library**, you can use [this code](https://github.com/ajaygunalan/kondo/blob/master/kondo.ino) as a reference to control from another controller board.
 4. Initially [open loop daisy chain testing (video)](https://www.youtube.com/watch?v=KiTWcHhEI2o)
-5. Away from Battery execution of code
-6. Towards Battery for dumping the code in arduino.
+5. Away from Battery dumping of code, see [here](https://github.com/ajaygunalan/kondo/blob/master/docs/write.png)
+6. Towards Battery for execution the code in arduino, opposite to previous one
 
 **To Do**
 1. **Test the Leg**
