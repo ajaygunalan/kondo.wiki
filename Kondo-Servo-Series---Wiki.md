@@ -10,6 +10,11 @@
 | 10           |11                |12              | 
 
 
+ID  = 13; Baudrate = 625000; Attached to the base of the board;
+
+ID  = 14; Baudrate = 1250000; Attached to the top of the board
+
+
 ### To control the [Kondo Servo Series](https://github.com/ajaygunalan/kondo/blob/master/docs/KRS-series_manual_Download_a4-En-V2.pdf):
 
 **From Arduino:** 
